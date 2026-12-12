@@ -28,6 +28,31 @@
 | 7 Grafite e painel de madeira | 10–18 mil | 7–13 mil (3–6 mil com letras entalhadas) | 17–31 mil | média |
 | **8 Sálvia e madeira** | 9–18 mil | **3,5–7 mil** | 12,5–25 mil | média |
 
+## Versões ENXUTAS (marceneiro faz pouco; nada muda em janelas, esquadrias e ar-condicionado)
+
+Princípios:
+- manter a estrutura da porta existente;
+- letras em ACM recortado (não letra-caixa de metal);
+- iluminação por refletor, sem luz por trás das letras;
+- pintar só o necessário.
+
+O marceneiro faz 2 a 3 peças pequenas (≈ 3–4 m² de madeira no total), que podem ser feitas na oficina e só fixadas no local.
+
+| Versão | O que o marceneiro faz | O que você paga a terceiros | Marcenaria | Desembolso | Total |
+|---|---|---|---|---|---|
+| **A — Marinho + painel de madeira** | Painel ripado ~3,0 × 0,8 m para o letreiro; revestimento da folha da porta com ripas; painel da bandeira com os nomes | Pintura da parede + faixa (~24 m², com andaime); letras ACM dourado; 2 refletores LED; retirada da placa antiga | 1,9–3,7 mil | 3,4–6,9 mil | **5,3–10,6 mil** |
+| **B — Sálvia + letras de madeira** | Letras e logo em madeira (CNC); revestimento da porta; painel da bandeira | Pintura (~24 m², com andaime); 2 spots; retirada da placa | 1,7–3,9 mil | 2,7–5,2 mil | **4,4–9,1 mil** |
+| **C — Mínima: faixa grafite + totem** | Totem ripado ~0,4 × 2,0 m ao lado da porta (logo, nomes, "1º andar"); revestimento da porta | Pintura **só** da faixa e da parede da porta (~10 m², por escada, sem andaime); letras ACM dourado; retirada da placa; refletores opcionais | 1,1–2,2 mil | 2,0–4,8 mil | **3,1–7,0 mil** |
+| **D — Creme + faixa verde + moldura** | Moldura/portal de madeira em volta da porta; painel da bandeira | Pintura (~24 m², com andaime) + pintura da porta existente; letras ACM dourado; 2 luminárias pescoço de ganso; retirada da placa | 0,7–1,6 mil | 3,6–7,5 mil | **4,3–9,1 mil** |
+
+O que mais barateia:
+1. letras em ACM em vez de metal (economia de R$ 3–7 mil);
+2. sem luz por trás das letras (−R$ 1,5–3,5 mil);
+3. não pintar a parede do andar de cima, o que dispensa andaime (−R$ 1,5–2,5 mil);
+4. manter a porta existente e só revesti-la.
+
+Observação sobre a porta: revestir a folha de alumínio com ripas acrescenta peso. Ideal fixar as ripas sobre compensado naval fino (10 mm) e conferir dobradiças e mola. Se a folha não aguentar, a alternativa mais barata é manter a porta e trocar só o adesivo (preto fosco ou jateado), deixando a madeira para a bandeira e o letreiro.
+
 ## Referências unitárias usadas
 
 **Marcenaria (madeira dura: cumaru, ipê, garapeira ou itaúba; instalada e com acabamento)**
