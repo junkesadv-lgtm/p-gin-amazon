@@ -116,3 +116,13 @@ Se a dívida do marceneiro cobrir **material e mão de obra**, o desembolso fica
    - uso comercial;
    - contrato;
    - isolamento e sigilo, se o locatário não for advogado.
+
+### Revisão para o marceneiro (15/12/2026)
+
+O caderno técnico está em `marcenaria/caderno-marcenaria-sala01.pdf`. Ele é gerado por `marcenaria/gerar_caderno.py`. Mudanças em relação ao estudo acima:
+
+- Profundidade do armário passou de 300 para **330 mm** para caber pasta AZ em pé (285 mm). Sobram ≈ 1,37 m livres, e as duas cadeiras continuam cabendo.
+- Armário em **2 colunas**, cada uma com **corpo inferior e corpo superior** separados, para subir a escada e passar na porta de 0,75 m.
+- Montagem no prumo próprio, porque a parede direita é a mais irregular: folga de 10–15 mm e tiras de ajuste recortadas (escribe).
+- Fechaduras com cilindro trocável, para trocar a cada locatário.
+- O caderno **não traz as estimativas de valor**: o marceneiro preenche a proposta, sem ancoragem.
