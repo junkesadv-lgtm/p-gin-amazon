@@ -53,3 +53,66 @@ Largura: armário raso 0,30 + circulação/cadeiras 1,40 = 1,70 m
    - uso comercial do imóvel;
    - contrato;
    - identificação separada na entrada.
+
+---
+
+## Conceito 5 — Sálvia + armários (híbrido escolhido para estudo, 15/12/2026)
+
+**Origem:** o verde-sálvia do conceito 3 com a estrutura do conceito 4 (armário alto com chave, mesa de atendimento e duas cadeiras de cliente). A decoração é neutra, sem símbolos jurídicos, para alugar a advogado ou a outro profissional (contador, psicólogo, corretor, consultor).
+
+**Arquivos** (em `conceitos/`):
+- `sala-5A-salvia-armario-carvalho.jpg`: paredes sálvia e armário em carvalho claro.
+- `sala-5B-armario-salvia-neutra.jpg`: paredes off-white, parede da janela sálvia e armário sálvia com coluna aberta em carvalho.
+- `sala-5-planta-baixa.jpg`: planta com cotas sobre as medidas estimadas.
+
+### Correção em relação às imagens
+
+Nas imagens de IA, o armário corre a parede inteira e a mesa fica no meio. **Na sala real (1,70 m) isso não fecha.** Com armário de 0,30 m mais a mesa, sobram menos de 0,60 m para o profissional passar até a cadeira. Por isso, a planta:
+
+- coloca o **armário alto na parede DIREITA**, da frente da mesa até a entrada (≈ 1,40 m). A porta abre para a esquerda, então o armário não briga com o giro dela;
+- encosta a **mesa (1,10 × 0,55 m) na parede direita** e deixa **0,60 m de passagem** à esquerda;
+- usa sobre a mesa, opcionalmente, um **aéreo** de 0,30 m a partir de ~1,80 m, que dá a continuidade visual das imagens sem bloquear a passagem;
+- põe as duas cadeiras de cliente (≈ 0,50 m cada) nos 1,40 m livres, fora do giro da porta.
+
+**Ponto de atenção:** as portas de abrir do armário (≈ 35 cm cada) varrem a área da cadeira do cliente encostada nele. No uso diário isso basta, já que se afasta a cadeira para abrir. Portas de correr resolvem, mas encarecem e pedem uns 5 cm a mais de profundidade.
+
+### O que o marceneiro faz
+
+| Peça | Especificação sugerida | Estimativa |
+|---|---|---|
+| Armário alto | ≈ 1,40 × 2,60 × 0,30 m, 4 portas, **fechadura em cada porta**, nicho aberto com fita LED; MDF 15/18 mm; **base em MDF RU** com rodapé recuado | R$ 3,0–5,5 mil |
+| Mesa | 1,10 × 0,55 m, tampo 25 mm (ou 18 mm engrossado), painel frontal, gaveteiro de 3 gavetas **com chave** | R$ 1,2–2,5 mil |
+| Aéreo (opcional) | ≈ 1,35 × 0,60 × 0,30 m sobre a mesa | R$ 0,8–1,5 mil |
+| **Subtotal marcenaria** | sem o aéreo / com o aéreo | **R$ 4,2–8 mil / 5–9,5 mil** |
+
+### Fora da marcenaria (desembolso)
+
+| Item | Estimativa |
+|---|---|
+| Pintura sálvia + off-white (material e mão de obra) | R$ 0,6–1,3 mil |
+| 1 cadeira ergonômica + 2 cadeiras de cliente | R$ 1,0–2,4 mil |
+| Elétrica: 3 spots LED, fita do nicho, tomadas e rede na mesa | R$ 0,6–1,4 mil |
+| Cortina ou persiana rolô | R$ 0,2–0,5 mil |
+| Fechadura nova com chave exclusiva do locatário | R$ 0,15–0,4 mil |
+| Quadro e cabideiro | R$ 0,2–0,5 mil |
+| **Subtotal** | **R$ 2,8–6,5 mil** |
+
+**Total:** R$ 7–14,5 mil (±30%, dez/2026).
+
+Se a dívida do marceneiro cobrir **material e mão de obra**, o desembolso fica perto de **R$ 2,8–6,5 mil**. Se cobrir só a mão de obra, some o MDF e as ferragens, ≈ 40–55% do valor da marcenaria. **Isso precisa ser combinado com ele por escrito.**
+
+### Versão A ou B?
+
+- **5A (armário em carvalho):** mais quente e "madeira". Mostra menos sujeira e marcas de uso, o que é bom para locação.
+- **5B (armário sálvia):** mais contemporânea e com mais cara de "projeto". Em MDF colorido liso, marcas de mão aparecem mais. Prefira acabamento texturizado.
+
+### Antes de encomendar
+
+1. Medição real e diagnóstico das manchas (umidade).
+2. Confirmar o lado da dobradiça da porta. Se a porta abrir para a direita, a planta espelha: armário à esquerda.
+3. Decidir se o aéreo entra.
+4. Pendências do `INTENCAO-E-PLANO.md`:
+   - autorização do proprietário, se for o caso;
+   - uso comercial;
+   - contrato;
+   - isolamento e sigilo, se o locatário não for advogado.
