@@ -137,7 +137,7 @@ Conteúdo:
 - mesa e gaveteiro;
 - portas;
 - aéreo e LED;
-- lista com 62 linhas de peças;
+- lista com 48 tipos de peça (98 peças com o aéreo);
 - fita de borda, ferragens, chapas e plano de corte;
 - sequência de montagem e tolerâncias.
 
