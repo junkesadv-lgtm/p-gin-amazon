@@ -126,3 +126,27 @@ O caderno técnico está em `marcenaria/caderno-marcenaria-sala01.pdf`. Ele é g
 - Montagem no prumo próprio, porque a parede direita é a mais irregular: folga de 10–15 mm e tiras de ajuste recortadas (escribe).
 - Fechaduras com cilindro trocável, para trocar a cada locatário.
 - O caderno **não traz as estimativas de valor**: o marceneiro preenche a proposta, sem ancoragem.
+
+### Projeto detalhado R1 (15/12/2026)
+
+O projeto detalhado está em `marcenaria/projeto-detalhado-marcenaria-sala01.pdf` (11 páginas). Ele é gerado por `marcenaria/gerar_projeto.py`, que é paramétrico: depois da medição, ajusta-se `PARAM` e gera-se de novo como R2. O PDF sai de `node imprimir_pdf.js <html> <pdf> "<rodapé>"`.
+
+Conteúdo:
+- elevação geral e corte;
+- montagem e furação dos corpos;
+- mesa e gaveteiro;
+- portas;
+- aéreo e LED;
+- lista com 62 linhas de peças;
+- fita de borda, ferragens, chapas e plano de corte;
+- sequência de montagem e tolerâncias.
+
+Chapas estimadas com o aéreo:
+- 3 de MDF 18 no padrão;
+- 1 de MDF 18 RU;
+- 1 de MDF 25;
+- 1 de MDF 15;
+- 1 de MDF 6 no padrão;
+- 1 de MDF 6 branco.
+
+A de MDF 25 e as de MDF 15 e 6 ficam com baixo aproveitamento; avaliar meia chapa ou sobras.
